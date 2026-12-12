@@ -2,7 +2,7 @@
 <p align='center'>
 <img src="https://readme-typing-svg.herokuapp.com/?color=%20c579&size=25&center=true&vCenter=true&width=433&height=75&lines=I%27m+Berke;Computer+Engineer+From+T%C3%BCrkiye;%40pcmuhendisii">
 </p>
-	<img src="https://komarev.com/ghpvc/?username=pcmuhendisii&label=Profile%20views&color=0047AB&style=plastic?" alt="7oSkaaa" height=25px, width=160px/> 
+	<img src="https://komarev.com/ghpvc/?username=devlogberke&label=Profile%20views&color=0047AB&style=plastic?" alt="7oSkaaa" height=25px, width=160px/> 
 
 <img align="right" src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExaXlmZGZhOXI3YmRydmtsdGEzOXRkOHdiamJsNmRhM284MG1qYW4wMyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/MF1kR4YmC2Z20/giphy.gif" width="270" height="270" frameBorder="0" class="giphy-embed" allowFullScreen></img>
 
@@ -37,7 +37,7 @@ I'm a student of computer engineer from Türkiye and I love so much coding
 ## Github Stats &nbsp;📊
 <br>
 <p align='center'>
-<img src="https://github-readme-stats.vercel.app/api?username=pcmuhendisii&show_icons=true&theme=github_dark">
+<img src="https://github-readme-stats.vercel.app/api?username=devlogberke&show_icons=true&theme=github_dark">
 </p>
 <hr>
 <br>
@@ -45,7 +45,7 @@ I'm a student of computer engineer from Türkiye and I love so much coding
 ## Most Used Languages 📚
 <br>
 <p align='center'>
-<img src="https://github-readme-stats.anuraghazra1.vercel.app/api/top-langs/?username=pcmuhendisii&theme=dark&hide_border=true&no-bg=true&no-frame=true&langs_count=10">
+<img src="https://github-readme-stats.anuraghazra1.vercel.app/api/top-langs/?username=devlogberke&theme=dark&hide_border=true&no-bg=true&no-frame=true&langs_count=10">
 </p>
 
 <hr>
